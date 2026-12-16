@@ -1,0 +1,1 @@
+{"name":"pagepack-studio","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node tests/static.mjs","test:browser":"node tests/test.cjs"},"devDependencies":{"playwright":"^1.51.0"}}
